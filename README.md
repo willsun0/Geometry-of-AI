@@ -1,6 +1,6 @@
 # Geometry of AI — GitHub Pages 
 
-This folder contains a completely static website. It has no dependencies, build step, or configuration files.
+This folder contains a static website. It has no dependencies, build step, or configuration files.
 
 ## Publish it 
 
