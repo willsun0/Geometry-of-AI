@@ -2,7 +2,7 @@
 
 This folder contains a completely static website. It has no dependencies, build step, or configuration files.
 
-## Publish it
+## Publish it 
 
 1. Create a new public repository on GitHub.
 2. Upload `index.html` to the main/root level of the repository and commit it.
