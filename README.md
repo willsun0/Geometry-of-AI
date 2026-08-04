@@ -1,4 +1,4 @@
-# Geometry of AI — GitHub Pages
+# Geometry of AI — GitHub Pages 
 
 This folder contains a completely static website. It has no dependencies, build step, or configuration files.
 
