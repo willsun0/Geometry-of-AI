@@ -10,4 +10,4 @@ This folder contains a completely static website. It has no dependencies, build 
 4. Under **Build and deployment**, choose **Deploy from a branch**.
 5. Select the `main` branch and `/ (root)`, then click **Save**.
 
-GitHub will display the public website link after it finishes publishing.
+GitHub will display the public website link after it finishes publishing. Have fun!
